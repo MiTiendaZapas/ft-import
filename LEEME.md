@@ -2,4 +2,4 @@
 
 https://mitiendastock.com/ft-import/
 
-Stock automático de Brasil, sin G5. Precios: tienda principal + $15.000.
+Stock automático de Brasil, sin G5. Precios: zapatillas $65.000, ojotas $55.000.
