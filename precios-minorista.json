@@ -1,0 +1,111 @@
+{
+  "_ayuda": [
+    "Precios de FT Import: los de la lista de la tienda principal + $15.000 (zapatillas 50.000 -> 65.000, ojotas 40.000 -> 55.000, etc.).",
+    "Gana la PRIMERA regla que coincide, de arriba hacia abajo. Sin venta por mayor."
+  ],
+  "wholesale": false,
+  "unit": {
+    "default": 65000,
+    "rules": [
+      {
+        "price": 55000,
+        "startsWith": [
+          "mind "
+        ]
+      },
+      {
+        "price": 35000,
+        "contains": [
+          "remera"
+        ]
+      },
+      {
+        "price": 43000,
+        "contains": [
+          "baggy nk"
+        ]
+      },
+      {
+        "price": 55000,
+        "contains": [
+          "ojotas"
+        ]
+      },
+      {
+        "price": 50000,
+        "contains": [
+          "niño",
+          "niños"
+        ]
+      },
+      {
+        "price": 70000,
+        "contains": [
+          "jordan low pink",
+          "jordan pink low"
+        ]
+      },
+      {
+        "price": 80000,
+        "contains": [
+          "jordan 11",
+          "retro 11 panda"
+        ]
+      },
+      {
+        "price": 75000,
+        "contains": [
+          "nike v5 blancas",
+          "nike v5 negras",
+          "nike v5 rosa",
+          "air jordan pipa gris",
+          "air jordan black",
+          "new balance 4000",
+          "nb 4000"
+        ]
+      },
+      {
+        "price": 75000,
+        "contains": [
+          "adidas 2000",
+          "air force con medias",
+          "puma 180",
+          "campus",
+          "shox",
+          "tl1",
+          "haylan",
+          "forum verde summer",
+          "jordan low 1 diamond",
+          "super star brillo",
+          "jordan diamond pipa blanca",
+          "jordan pink",
+          "negras medias",
+          "jordan 1 brillosa",
+          "exclusivas white"
+        ]
+      },
+      {
+        "price": 75000,
+        "containsAll": [
+          "9060",
+          "brillo"
+        ]
+      },
+      {
+        "price": 70000,
+        "contains": [
+          "530",
+          "retro 4",
+          "retro 1",
+          "jordan low glister",
+          "jordan",
+          "abzorb",
+          "9060",
+          "running",
+          "nova",
+          "new balance"
+        ]
+      }
+    ]
+  }
+}
